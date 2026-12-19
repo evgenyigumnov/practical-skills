@@ -17,6 +17,11 @@
     <td align="center" width="33%"><a href="assets/book-covers/original/prediction.jpg"><img src="assets/book-covers/preview/prediction.jpg" alt="Обложка книги Думай медленно — предсказывай точно: искусство и наука предвидеть опасность" width="140"></a><br><strong>Думай медленно — предсказывай точно: искусство и наука предвидеть опасность</strong><br>Филип Тетлок, Дэн Гарднер</td>
     <td align="center" width="33%"><a href="assets/book-covers/original/rat.jpg"><img src="assets/book-covers/preview/rat.jpg" alt="Обложка книги Как быть крысой: искусство интриг и выживания на работе" width="140"></a><br><strong>Как быть крысой: искусство интриг и выживания на работе</strong><br>Йооп Сгрийверс</td>
   </tr>
+  <tr>
+    <td align="center" width="33%"><a href="assets/book-covers/original/ad-creative.webp"><img src="assets/book-covers/preview/ad-creative.jpg" alt="Обложка книги Hey Whipple, Squeeze This!" width="140"></a><br><strong>Hey Whipple, Squeeze This!</strong><br>Люк Салливан, Сэм Беннетт</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/prison.png"><img src="assets/book-covers/preview/prison.jpg" alt="Обложка книги Как выжить в тюрьме" width="140"></a><br><strong>Как выжить в тюрьме</strong><br>Андрей В. Кудин</td>
+    <td width="33%"></td>
+  </tr>
 </table>
 
 В колонке «Файлы навыка» первым указан `SKILL.md`, затем пронумерованы ссылки на остальные файлы внутри папки навыка.
