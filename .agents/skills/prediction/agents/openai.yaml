@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prediction"
+  short_description: "Вероятностные прогнозы по Тетлоку и Гарднеру"
