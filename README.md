@@ -6,14 +6,14 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="assets/book-covers/original/mba.png"><img src="assets/book-covers/preview/mba.jpg" alt="Обложка книги Сам себе MBA" width="140"></a><br><strong>Сам себе MBA</strong><br>Джош Кауфман</td>
-    <td align="center" width="33%"><a href="assets/book-covers/original/clean-code.jpg"><img src="assets/book-covers/preview/clean-code.jpg" alt="Обложка книги Чистый код" width="140"></a><br><strong>Чистый код</strong><br>Роберт Сесил Мартин</td>
-    <td align="center" width="33%"><a href="assets/book-covers/original/investment.png"><img src="assets/book-covers/preview/investment.jpg" alt="Обложка книги Инвестировать — это просто" width="140"></a><br><strong>Инвестировать — это просто</strong><br>Владимир Савенок</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/mba.png"><img src="assets/book-covers/preview/mba.jpg" alt="Обложка книги Сам себе MBA: самообразование на 100%" width="140"></a><br><strong>Сам себе MBA: самообразование на 100%</strong><br>Джош Кауфман</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/clean-code.jpg"><img src="assets/book-covers/preview/clean-code.jpg" alt="Обложка книги Чистый код: создание, анализ и рефакторинг" width="140"></a><br><strong>Чистый код: создание, анализ и рефакторинг</strong><br>Роберт Сесил Мартин</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/investment.png"><img src="assets/book-covers/preview/investment.jpg" alt="Обложка книги Инвестировать — это просто: руководство по эффективному управлению капиталом" width="140"></a><br><strong>Инвестировать — это просто: руководство по эффективному управлению капиталом</strong><br>Владимир Савенок</td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="assets/book-covers/original/negotiation.jpg"><img src="assets/book-covers/preview/negotiation.jpg" alt="Обложка книги Никаких компромиссов" width="140"></a><br><strong>Никаких компромиссов</strong><br>Крис Восс, Тал Рэз</td>
-    <td align="center" width="33%"><a href="assets/book-covers/original/prediction.jpg"><img src="assets/book-covers/preview/prediction.jpg" alt="Обложка книги Думай медленно — предсказывай точно" width="140"></a><br><strong>Думай медленно — предсказывай точно</strong><br>Филип Тетлок, Дэн Гарднер</td>
-    <td align="center" width="33%"><a href="assets/book-covers/original/rat.jpg"><img src="assets/book-covers/preview/rat.jpg" alt="Обложка книги Как быть крысой" width="140"></a><br><strong>Как быть крысой</strong><br>Йооп Сгрийверс</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/negotiation.jpg"><img src="assets/book-covers/preview/negotiation.jpg" alt="Обложка книги Никаких компромиссов: веди переговоры так, словно от них зависит твоя жизнь" width="140"></a><br><strong>Никаких компромиссов: веди переговоры так, словно от них зависит твоя жизнь</strong><br>Крис Восс, Тал Рэз</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/prediction.jpg"><img src="assets/book-covers/preview/prediction.jpg" alt="Обложка книги Думай медленно — предсказывай точно: искусство и наука предвидеть опасность" width="140"></a><br><strong>Думай медленно — предсказывай точно: искусство и наука предвидеть опасность</strong><br>Филип Тетлок, Дэн Гарднер</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/rat.jpg"><img src="assets/book-covers/preview/rat.jpg" alt="Обложка книги Как быть крысой: искусство интриг и выживания на работе" width="140"></a><br><strong>Как быть крысой: искусство интриг и выживания на работе</strong><br>Йооп Сгрийверс</td>
   </tr>
 </table>
 
