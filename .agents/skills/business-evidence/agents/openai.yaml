@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Evidence"
+  short_description: "Проверка причин успеха и обоснованности бизнес-решений"
+  default_prompt: "Используй $business-evidence, чтобы проверить мой вывод о причинах роста и предложить способ отличить его от других объяснений."
