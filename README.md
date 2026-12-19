@@ -4,23 +4,53 @@
 
 ## Каталог навыков и книг
 
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="assets/book-covers/original/mba.png"><img src="assets/book-covers/preview/mba.jpg" alt="Обложка книги Сам себе MBA" width="140"></a><br><strong>Сам себе MBA</strong><br>Джош Кауфман</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/clean-code.jpg"><img src="assets/book-covers/preview/clean-code.jpg" alt="Обложка книги Чистый код" width="140"></a><br><strong>Чистый код</strong><br>Роберт Сесил Мартин</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/investment.png"><img src="assets/book-covers/preview/investment.jpg" alt="Обложка книги Инвестировать — это просто" width="140"></a><br><strong>Инвестировать — это просто</strong><br>Владимир Савенок</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="assets/book-covers/original/negotiation.jpg"><img src="assets/book-covers/preview/negotiation.jpg" alt="Обложка книги Никаких компромиссов" width="140"></a><br><strong>Никаких компромиссов</strong><br>Крис Восс, Тал Рэз</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/prediction.jpg"><img src="assets/book-covers/preview/prediction.jpg" alt="Обложка книги Думай медленно — предсказывай точно" width="140"></a><br><strong>Думай медленно — предсказывай точно</strong><br>Филип Тетлок, Дэн Гарднер</td>
+    <td align="center" width="33%"><a href="assets/book-covers/original/rat.jpg"><img src="assets/book-covers/preview/rat.jpg" alt="Обложка книги Как быть крысой" width="140"></a><br><strong>Как быть крысой</strong><br>Йооп Сгрийверс</td>
+  </tr>
+</table>
+
+Нажмите на превью, чтобы открыть исходный файл обложки. Уменьшенные копии для мозаики и исходные файлы лежат в `assets/book-covers/preview/` и `assets/book-covers/original/`; названия книг в таблице ведут на страницы издателей.
+
 | Навык | Книга-основа | Файлы навыка | Для чего нужен |
 |---|---|---|---|
-| `mba` | «Сам себе MBA» | [SKILL.md](.agents/skills/mba/SKILL.md) | Разбирать бизнес-идеи, рынки, ценность продукта, продажи, ценообразование, экономику и работу команды. |
-| `clean-code` | «Чистый код» | [SKILL.md](.agents/skills/clean-code/SKILL.md) | Писать и улучшать читаемый код, проводить ревью, находить запахи и выбирать безопасные шаги рефакторинга. |
-| `investment` | «Инвестировать просто» — Савенок | [SKILL.md](.agents/skills/investment/SKILL.md) | Планировать личный портфель, разбираться в инструментах, рисках и ребалансировке. |
-| `negotiation` | «Никаких компромиссов. Веди переговоры так, будто от них зависит твоя жизнь» | [SKILL.md](.agents/skills/negotiation/SKILL.md) | Готовиться к сложным разговорам, слушать, задавать вопросы и вырабатывать договорённости. |
-| `prediction` | «Думай медленно, предсказывай точно» | [SKILL.md](.agents/skills/prediction/SKILL.md) | Формулировать проверяемые прогнозы, оценивать вероятности, обновлять мнение и разбирать точность прогнозов. |
-| `rat` | «Как быть крысой. Искусство интриг и выживания на работе» | [SKILL.md](.agents/skills/rat/SKILL.md) | Разбирать влияние и интересы на работе, распознавать офисные конфликты и выбирать стратегию действий. |
+| `mba` | [«Сам себе MBA»](https://www.mann-ivanov-ferber.ru/catalog/product/personal-mba/): самообразование на 100%<br>Джош Кауфман | [SKILL.md](.agents/skills/mba/SKILL.md) | Разбирать бизнес-идеи, рынки, ценность продукта, продажи, ценообразование, экономику и работу команды. |
+| `clean-code` | [«Чистый код»](https://www.piter.com/collection/kompyutery-i-internet/product/chistyy-kod-sozdanie-analiz-i-refaktoring-biblioteka-programmista-45ccca): создание, анализ и рефакторинг<br>Роберт Сесил Мартин | [SKILL.md](.agents/skills/clean-code/SKILL.md) | Писать и улучшать читаемый код, проводить ревью, находить запахи и выбирать безопасные шаги рефакторинга. |
+| `investment` | [«Инвестировать — это просто»](https://www.mann-ivanov-ferber.ru/catalog/product/v-savenok/): руководство по эффективному управлению капиталом<br>Владимир Савенок | [SKILL.md](.agents/skills/investment/SKILL.md) | Планировать личный портфель, разбираться в инструментах, рисках и ребалансировке. |
+| `negotiation` | [«Никаких компромиссов»](https://bombora.ru/book/80908/): веди переговоры так, словно от них зависит твоя жизнь<br>Крис Восс, Тал Рэз | [SKILL.md](.agents/skills/negotiation/SKILL.md) | Готовиться к сложным разговорам, слушать, задавать вопросы и вырабатывать договорённости. |
+| `prediction` | [«Думай медленно — предсказывай точно»](https://ast.ru/book/dumay-medlenno-predskazyvay-tochno-723909/): искусство и наука предвидеть опасность<br>Филип Тетлок, Дэн Гарднер | [SKILL.md](.agents/skills/prediction/SKILL.md) | Формулировать проверяемые прогнозы, оценивать вероятности, обновлять мнение и разбирать точность прогнозов. |
+| `rat` | [«Как быть крысой»](https://www.olbuss.ru/catalog/kak-byt-krysoy-iskusstvo-intrig-i-vyzhivaniya-na-rabote/): искусство интриг и выживания на работе<br>Йооп Сгрийверс | [SKILL.md](.agents/skills/rat/SKILL.md) | Разбирать влияние и интересы на работе, распознавать офисные конфликты и выбирать стратегию действий. |
+
+В русской карточке издателя переговорной книги указан Крис Восс; Тал Рэз указан как соавтор оригинального издания ([издательская карточка](https://www.penguin.co.uk/books/431574/never-split-the-difference-by-chris-voss-and-tahl-raz/9781847941497)).
 
 ## Методология
 
 Навыки создавались как практические руководства для AI-чат-бота или агента, а не как конспекты, привязанные к конкретному изданию. В основе — идеи указанных книг, изложенные своими словами и организованные вокруг задач пользователя.
 
-Использовались два промпта:
+Исходные запросы приведены ниже в универсальной форме: название книги и имя навыка можно заменить под конкретную задачу. Первый промпт использовался с Astra 6.3, второй — с Luna 6.
 
-1. **Astra 6.3** — создать навык `negotiation` на основе книги, не складывать всё в один `SKILL.md`, а вынести материалы в отдельные тематические Markdown-файлы.
-2. **Luna 6** — сделать файлы в `references` самодостаточными: не ссылаться на строки и главы книги, потому что исходный текст не будет доступен агенту.
+**Создание навыка**
+
+```text
+На основе книги «<название книги>» создай навык `<skill-name>` для AI-чат-ботов и агентов.
+
+Не складывай весь материал в один SKILL.md. Вынеси подробности в подчинённые Markdown-файлы по темам и добавь из SKILL.md ссылки на нужные файлы.
+```
+
+**Самодостаточные материалы**
+
+```text
+В файлах .md в папке references не ссылайся на страницы, строки и главы книги: исходный текст книги при использовании навыка будет недоступен.
+
+Сделай навык самодостаточным: каждый тематический файл должен содержать достаточно контекста для понимания и применения описанного подхода.
+```
 
 Эти требования задают общую структуру набора:
 
