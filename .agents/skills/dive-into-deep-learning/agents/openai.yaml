@@ -1,0 +1,4 @@
+interface:
+  display_name: "Глубокое обучение · D2L"
+  short_description: "Разбор нейросетей, экспериментов и ошибок в PyTorch"
+  default_prompt: "Используй $dive-into-deep-learning, чтобы найти причину роста ошибки на валидации и предложить проверочный эксперимент."
