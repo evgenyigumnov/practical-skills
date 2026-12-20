@@ -1,0 +1,5 @@
+interface:
+  display_name: "Investment Valuation"
+  short_description: "Оценка бизнеса и акций, проверка DCF и мультипликаторов"
+  default_prompt: "Примени $investment-valuation, чтобы выбрать модель для этой компании, оценить акцию и показать, какие допущения сильнее всего влияют на результат."
+
