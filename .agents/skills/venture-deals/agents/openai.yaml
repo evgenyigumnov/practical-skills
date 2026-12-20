@@ -1,0 +1,4 @@
+interface:
+  display_name: "Venture Deals"
+  short_description: "Венчурные раунды, условия сделки и расчёт долей"
+  default_prompt: "Примени $venture-deals, чтобы сравнить два term sheet с позиции основателей, рассчитать выплаты при продаже и подготовить встречное предложение."
