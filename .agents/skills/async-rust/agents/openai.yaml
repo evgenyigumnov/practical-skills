@@ -1,0 +1,3 @@
+interface:
+  display_name: "Асинхронный Rust"
+  short_description: "Разработка, отладка и тестирование async-кода на Rust"

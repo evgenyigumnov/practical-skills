@@ -1,0 +1,3 @@
+interface:
+  display_name: "Программирование на Rust"
+  short_description: "Объяснение, разработка, отладка и ревью кода на Rust"
